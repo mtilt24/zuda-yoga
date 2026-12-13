@@ -6,6 +6,8 @@ Landing pages for Zuda Yoga retreats and events.
 
 - `index.html` — Sacred Reset Costa Rica, October 17–24, 2026 with Jimmy Wheeler and Heidi Hemler. All CTAs route to [WeTravel](https://www.wetravel.com/trips/costa-rica-sacred-reset-flow-2026-with-jimmy-wheeler-heidi-hemler-copy-jimmy-wheeler-3712196899).
 
+- `portugal/index.html` — Sacred Reset & Flow Portugal, September 22–27, 2027 with Heidi Hemler and Jimmy Wheeler. Draft preview for review (noindex). The page body is the same code that goes into the Squarespace Code block. All CTAs route to [WeTravel](https://www.wetravel.com/trips/sacred-reset-flow-portugal-2027-jimmy-wheeler-5846885418).
+
 ## Hosting
 
 Designed for GitHub Pages at `https://mtilt24.github.io/zuda-yoga/`.
