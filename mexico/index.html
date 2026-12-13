@@ -8,135 +8,134 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Source+Sans+3:wght@300;400;600;700&display=swap">
 <style>
 html,body{margin:0;padding:0;background:#FFFFFF}
-.draft-bar{background:#DDBC89;color:#313131;font-family:'Source Sans 3',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.5;padding:12px 18px;text-align:center}
+.draft-bar{background:#DDBC89;color:#313131;font-family:'Source Sans 3',Helvetica,Arial,sans-serif;font-size:14px;line-height:1.45;padding:9px 18px;text-align:center}
 .draft-bar strong{font-family:'Oswald',Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:2px;font-weight:500}
 </style>
 </head>
 <body>
-<div class="draft-bar"><strong>Draft preview for review.</strong> This page is not live on zudayoga.com yet. Anything marked [TO CONFIRM] is still an open question. The dashed circle marks a photo still needed: Jean's headshot.</div>
-<div id="zuda-mx">
+<div class="draft-bar"><strong>Draft preview for review.</strong> Not live on zudayoga.com yet. [TO CONFIRM] marks an open question. Jean's photo is still needed.</div>
+<div id="zuda-mx" style="--zmx-hosts: 3;">
 <style>
 #zuda-mx, #zuda-mx * { box-sizing: border-box !important; }
-#zuda-mx { width: 100% !important; margin: 0 auto !important; background: #FFFFFF !important; color: #313131 !important; font-family: 'Source Sans 3', 'Source Sans Pro', Helvetica, Arial, sans-serif !important; font-size: 17px !important; line-height: 1.7 !important; }
+#zuda-mx { width: 100% !important; margin: 0 auto !important; background: #FFFFFF !important; color: #313131 !important; font-family: 'Source Sans 3', 'Source Sans Pro', Helvetica, Arial, sans-serif !important; font-size: 17px !important; line-height: 1.7 !important; overflow-x: hidden !important; }
 #zuda-mx p { font-family: 'Source Sans 3', 'Source Sans Pro', Helvetica, Arial, sans-serif !important; color: #313131 !important; margin: 0 0 16px !important; font-size: 17px !important; line-height: 1.7 !important; }
-#zuda-mx h1, #zuda-mx h2, #zuda-mx h3, #zuda-mx .zmx-label { font-family: 'Oswald', 'Brandon Grotesque', Helvetica, Arial, sans-serif !important; text-transform: uppercase !important; font-weight: 500 !important; letter-spacing: 2px !important; margin: 0 !important; }
+#zuda-mx h1, #zuda-mx h2, #zuda-mx h3, #zuda-mx .zmx-label { font-family: 'Oswald', 'Brandon Grotesque', Helvetica, Arial, sans-serif !important; text-transform: uppercase !important; font-weight: 500 !important; letter-spacing: 2px !important; margin: 0 !important; color: #313131 !important; }
 #zuda-mx a { text-decoration: none !important; }
-#zuda-mx .zmx-wrap { max-width: 1040px !important; margin: 0 auto !important; padding: 0 22px !important; }
-#zuda-mx .zmx-section { padding: 56px 0 !important; }
+#zuda-mx a:focus-visible { outline: 3px solid #DDBC89 !important; outline-offset: 3px !important; }
+#zuda-mx img { display: block !important; max-width: 100% !important; }
+#zuda-mx figure { margin: 0 !important; }
+#zuda-mx .zmx-wrap { max-width: 1120px !important; margin: 0 auto !important; padding: 0 22px !important; }
+#zuda-mx .zmx-section { padding: 60px 0 !important; }
 #zuda-mx .zmx-silver { background: #F3F3F3 !important; }
 #zuda-mx .zmx-charcoal { background: #313131 !important; }
-#zuda-mx .zmx-hero { position: relative !important; background: #313131 !important; overflow: hidden !important; }
-#zuda-mx .zmx-hero-img { width: 100% !important; min-height: 260px !important; }
-#zuda-mx .zmx-hero-text { padding: 40px 22px 48px !important; text-align: center !important; }
-#zuda-mx .zmx-eyebrow { color: #DDBC89 !important; font-size: 13px !important; letter-spacing: 5px !important; margin-bottom: 14px !important; display: block !important; }
-#zuda-mx .zmx-hero h1 { color: #FFFFFF !important; font-size: 40px !important; line-height: 1.1 !important; letter-spacing: 3px !important; margin-bottom: 16px !important; }
-#zuda-mx .zmx-hero .zmx-sub { color: #FFFFFF !important; font-size: 18px !important; margin: 0 auto 10px !important; max-width: 560px !important; }
-#zuda-mx .zmx-hero .zmx-dates { color: #DDBC89 !important; font-family: 'Oswald', 'Brandon Grotesque', Helvetica, Arial, sans-serif !important; text-transform: uppercase !important; letter-spacing: 2px !important; font-size: 15px !important; margin: 0 0 26px !important; }
-#zuda-mx .zmx-btn { display: inline-block !important; font-family: 'Oswald', 'Brandon Grotesque', Helvetica, Arial, sans-serif !important; text-transform: uppercase !important; font-size: 14px !important; font-weight: 500 !important; letter-spacing: 3px !important; padding: 16px 34px !important; border-radius: 1px !important; margin: 6px 6px !important; }
+#zuda-mx .zmx-wave { display: block !important; width: 160px !important; height: 18px !important; margin: 0 0 18px !important; }
+#zuda-mx .zmx-h2 { font-size: 34px !important; line-height: 1.08 !important; letter-spacing: 1.5px !important; margin-bottom: 14px !important; }
+#zuda-mx .zmx-lede { max-width: 620px !important; font-size: 18px !important; margin-bottom: 30px !important; }
+#zuda-mx .zmx-hero { position: relative !important; display: flex !important; align-items: flex-end !important; min-height: 620px !important; min-height: 88svh !important; background: #313131 !important; overflow: hidden !important; }
+#zuda-mx .zmx-hero > img { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; object-fit: cover !important; }
+#zuda-mx .zmx-hero::after { content: "" !important; position: absolute !important; inset: 0 !important; background: linear-gradient(180deg, rgba(49,49,49,0) 22%, rgba(49,49,49,0.62) 58%, rgba(49,49,49,0.95) 100%) !important; }
+#zuda-mx .zmx-hero-text { position: relative !important; z-index: 2 !important; width: 100% !important; max-width: 1120px !important; margin: 0 auto !important; padding: 0 22px 44px !important; }
+#zuda-mx .zmx-eyebrow { color: #DDBC89 !important; font-size: 14px !important; letter-spacing: 4px !important; display: block !important; margin-bottom: 10px !important; }
+#zuda-mx .zmx-hero h1 { color: #FFFFFF !important; font-size: 62px !important; font-size: clamp(54px, 15vw, 136px) !important; line-height: 0.92 !important; letter-spacing: 1px !important; margin-bottom: 18px !important; }
+#zuda-mx .zmx-hero .zmx-sub { color: #FFFFFF !important; font-size: 18px !important; margin: 0 0 8px !important; max-width: 520px !important; }
+#zuda-mx .zmx-hero .zmx-dates { color: #DDBC89 !important; font-family: 'Oswald', 'Brandon Grotesque', Helvetica, Arial, sans-serif !important; text-transform: uppercase !important; letter-spacing: 2px !important; font-size: 15px !important; margin: 0 0 24px !important; }
+#zuda-mx .zmx-hero .zmx-note { color: #FFFFFF !important; font-size: 14.5px !important; margin: 16px 0 0 !important; }
+#zuda-mx .zmx-btn { display: inline-block !important; font-family: 'Oswald', 'Brandon Grotesque', Helvetica, Arial, sans-serif !important; text-transform: uppercase !important; font-size: 14px !important; font-weight: 500 !important; letter-spacing: 3px !important; padding: 16px 30px !important; border-radius: 1px !important; margin: 0 8px 8px 0 !important; }
 #zuda-mx .zmx-btn-gold { background: #DDBC89 !important; color: #313131 !important; border: 2px solid #DDBC89 !important; }
 #zuda-mx .zmx-btn-gold:hover { background: #FFFFFF !important; border-color: #FFFFFF !important; }
 #zuda-mx .zmx-btn-line { background: transparent !important; color: #FFFFFF !important; border: 2px solid #FFFFFF !important; }
 #zuda-mx .zmx-btn-line:hover { background: #FFFFFF !important; color: #313131 !important; }
 #zuda-mx .zmx-btn-dark { background: #313131 !important; color: #FFFFFF !important; border: 2px solid #313131 !important; }
 #zuda-mx .zmx-btn-dark:hover { background: #DDBC89 !important; color: #313131 !important; border-color: #DDBC89 !important; }
-#zuda-mx .zmx-wave { display: block !important; width: 160px !important; height: 18px !important; margin: 0 auto 22px !important; }
-#zuda-mx .zmx-intro { max-width: 680px !important; margin: 0 auto !important; text-align: center !important; }
-#zuda-mx .zmx-intro h2 { color: #313131 !important; font-size: 28px !important; line-height: 1.25 !important; margin-bottom: 20px !important; }
-#zuda-mx .zmx-facts { display: grid !important; grid-template-columns: 1fr !important; gap: 0 !important; border-top: 1px solid #DDBC89 !important; }
-#zuda-mx .zmx-fact { padding: 20px 6px !important; border-bottom: 1px solid #DDBC89 !important; text-align: center !important; }
-#zuda-mx .zmx-fact .zmx-label { color: #DDBC89 !important; font-size: 13px !important; letter-spacing: 4px !important; display: block !important; margin-bottom: 6px !important; }
-#zuda-mx .zmx-fact p { color: #FFFFFF !important; margin: 0 !important; font-size: 17px !important; }
-#zuda-mx .zmx-h2 { color: #313131 !important; font-size: 26px !important; text-align: center !important; margin-bottom: 30px !important; }
-#zuda-mx .zmx-list { list-style: none !important; padding: 0 !important; margin: 0 auto !important; max-width: 760px !important; }
-#zuda-mx .zmx-list li { position: relative !important; padding: 18px 0 18px 26px !important; border-top: 1px solid #DDBC89 !important; margin: 0 !important; }
-#zuda-mx .zmx-list li:last-child { border-bottom: 1px solid #DDBC89 !important; }
-#zuda-mx .zmx-list li::before { content: "" !important; position: absolute !important; left: 0 !important; top: 28px !important; width: 9px !important; height: 9px !important; border-radius: 50% !important; background: #DDBC89 !important; }
-#zuda-mx .zmx-list .zmx-label { color: #313131 !important; font-size: 15px !important; letter-spacing: 3px !important; display: block !important; margin-bottom: 4px !important; }
-#zuda-mx .zmx-list p { margin: 0 !important; }
-#zuda-mx .zmx-two { display: grid !important; grid-template-columns: 1fr !important; gap: 28px !important; align-items: center !important; }
-#zuda-mx .zmx-two h2 { color: #313131 !important; font-size: 26px !important; margin-bottom: 16px !important; }
+#zuda-mx .zmx-facts { display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 0 !important; }
+#zuda-mx .zmx-fact { padding: 18px 10px 18px 0 !important; border-bottom: 1px solid rgba(221,188,137,0.45) !important; }
+#zuda-mx .zmx-fact .zmx-label { color: #DDBC89 !important; font-size: 12.5px !important; letter-spacing: 3px !important; display: block !important; margin-bottom: 4px !important; }
+#zuda-mx .zmx-fact p { color: #FFFFFF !important; margin: 0 !important; font-size: 16px !important; line-height: 1.45 !important; }
+#zuda-mx .zmx-intro { display: grid !important; grid-template-columns: 1fr !important; gap: 30px !important; align-items: center !important; }
+#zuda-mx .zmx-duo { display: grid !important; grid-template-columns: 1.25fr 1fr !important; gap: 10px !important; align-items: end !important; }
+#zuda-mx .zmx-duo img { width: 100% !important; object-fit: cover !important; border-radius: 2px !important; }
+#zuda-mx .zmx-duo img:first-child { aspect-ratio: 4 / 5 !important; }
+#zuda-mx .zmx-duo img:last-child { aspect-ratio: 3 / 4 !important; margin-bottom: 26px !important; }
+#zuda-mx .zmx-rows { display: grid !important; grid-template-columns: 1fr !important; gap: 38px !important; }
+#zuda-mx .zmx-row img { width: 100% !important; aspect-ratio: 4 / 3 !important; object-fit: cover !important; border-radius: 2px !important; }
+#zuda-mx .zmx-row h3 { font-size: 21px !important; letter-spacing: 2px !important; margin: 16px 0 6px !important; }
+#zuda-mx .zmx-row p { margin: 0 !important; max-width: 520px !important; }
+#zuda-mx .zmx-strip { display: flex !important; gap: 12px !important; overflow-x: auto !important; scroll-snap-type: x mandatory !important; -webkit-overflow-scrolling: touch !important; padding: 0 22px 14px !important; scrollbar-width: thin !important; scrollbar-color: #DDBC89 transparent !important; }
+#zuda-mx .zmx-strip figure { flex: 0 0 78% !important; scroll-snap-align: start !important; }
+#zuda-mx .zmx-strip img { width: 100% !important; aspect-ratio: 4 / 5 !important; object-fit: cover !important; border-radius: 2px !important; }
+#zuda-mx .zmx-strip.zmx-strip-wide img { aspect-ratio: 3 / 2 !important; }
+#zuda-mx .zmx-strip figcaption { font-family: 'Oswald', 'Brandon Grotesque', Helvetica, Arial, sans-serif !important; text-transform: uppercase !important; letter-spacing: 2.5px !important; font-size: 13px !important; color: #313131 !important; padding-top: 10px !important; }
+#zuda-mx .zmx-swipe { font-family: 'Oswald', 'Brandon Grotesque', Helvetica, Arial, sans-serif !important; text-transform: uppercase !important; letter-spacing: 3px !important; font-size: 12px !important; color: #313131 !important; margin: 0 0 14px !important; }
+#zuda-mx .zmx-two { display: grid !important; grid-template-columns: 1fr !important; gap: 26px !important; align-items: center !important; }
+#zuda-mx .zmx-two > img { width: 100% !important; aspect-ratio: 4 / 3 !important; object-fit: cover !important; border-radius: 2px !important; }
 #zuda-mx .zmx-press { border-left: 3px solid #DDBC89 !important; padding: 4px 0 4px 18px !important; margin-top: 22px !important; }
 #zuda-mx .zmx-press p { font-size: 15.5px !important; font-style: italic !important; margin: 0 !important; }
-#zuda-mx .zmx-hosts { display: grid !important; grid-template-columns: 1fr !important; gap: 40px !important; max-width: 900px !important; margin: 0 auto !important; }
-#zuda-mx .zmx-host { text-align: center !important; }
-#zuda-mx .zmx-host h3 { color: #313131 !important; font-size: 21px !important; margin: 18px 0 10px !important; }
-#zuda-mx .zmx-know { max-width: 760px !important; margin: 0 auto !important; }
-#zuda-mx .zmx-know p { font-size: 16px !important; }
-#zuda-mx .zmx-know strong { font-family: 'Oswald', 'Brandon Grotesque', Helvetica, Arial, sans-serif !important; text-transform: uppercase !important; letter-spacing: 2px !important; font-weight: 500 !important; font-size: 14px !important; color: #313131 !important; }
-#zuda-mx .zmx-close { text-align: center !important; padding: 64px 22px !important; }
-#zuda-mx .zmx-close h2 { color: #FFFFFF !important; font-size: 30px !important; line-height: 1.2 !important; margin-bottom: 14px !important; }
-#zuda-mx .zmx-close p { color: #FFFFFF !important; max-width: 560px !important; margin: 0 auto 26px !important; }
-#zuda-mx .zmx-close .zmx-small { color: #DDBC89 !important; font-size: 14.5px !important; margin: 22px auto 0 !important; }
+#zuda-mx .zmx-band { width: 100% !important; height: 300px !important; object-fit: cover !important; object-position: center 30% !important; }
+#zuda-mx .zmx-hosts { display: grid !important; grid-template-columns: 1fr !important; gap: 40px !important; }
+#zuda-mx .zmx-host img, #zuda-mx .zmx-host .zmx-ph { width: 100% !important; max-width: 420px !important; aspect-ratio: 4 / 5 !important; object-fit: cover !important; object-position: center 20% !important; border-radius: 2px !important; }
+#zuda-mx .zmx-host h3 { font-size: 24px !important; margin: 18px 0 4px !important; }
+#zuda-mx .zmx-creds { font-family: 'Oswald', 'Brandon Grotesque', Helvetica, Arial, sans-serif !important; text-transform: uppercase !important; letter-spacing: 2px !important; font-size: 13px !important; color: #313131 !important; margin: 0 0 10px !important; }
+#zuda-mx .zmx-ph { display: flex !important; align-items: center !important; justify-content: center !important; text-align: center !important; background: #F3F3F3 !important; border: 2px dashed #DDBC89 !important; font-family: 'Oswald', 'Brandon Grotesque', Helvetica, Arial, sans-serif !important; text-transform: uppercase !important; letter-spacing: 2px !important; font-size: 13px !important; color: #313131 !important; padding: 18px !important; }
+#zuda-mx .zmx-quote { padding: 54px 0 !important; }
+#zuda-mx .zmx-quote blockquote { margin: 0 !important; padding: 0 !important; border: 0 !important; font-family: 'Oswald', 'Brandon Grotesque', Helvetica, Arial, sans-serif !important; text-transform: uppercase !important; color: #FFFFFF !important; font-size: 28px !important; font-size: clamp(26px, 6vw, 46px) !important; line-height: 1.15 !important; letter-spacing: 1.5px !important; max-width: 860px !important; }
+#zuda-mx .zmx-quote p { color: #DDBC89 !important; margin: 16px 0 0 !important; font-size: 15px !important; }
+#zuda-mx .zmx-know { display: grid !important; grid-template-columns: 1fr !important; gap: 0 !important; }
+#zuda-mx .zmx-know > div { padding: 18px 0 !important; border-top: 1px solid #DDBC89 !important; }
+#zuda-mx .zmx-know h3 { font-size: 15px !important; letter-spacing: 2.5px !important; margin-bottom: 6px !important; }
+#zuda-mx .zmx-know p { font-size: 16px !important; margin: 0 !important; }
+#zuda-mx .zmx-close { position: relative !important; display: flex !important; align-items: flex-end !important; min-height: 520px !important; background: #313131 !important; overflow: hidden !important; }
+#zuda-mx .zmx-close > img { position: absolute !important; inset: 0 !important; width: 100% !important; height: 100% !important; object-fit: cover !important; object-position: center 30% !important; }
+#zuda-mx .zmx-close::after { content: "" !important; position: absolute !important; inset: 0 !important; background: linear-gradient(180deg, rgba(49,49,49,0.1) 0%, rgba(49,49,49,0.62) 55%, rgba(49,49,49,0.95) 100%) !important; }
+#zuda-mx .zmx-close-text { position: relative !important; z-index: 2 !important; width: 100% !important; max-width: 1120px !important; margin: 0 auto !important; padding: 0 22px 48px !important; }
+#zuda-mx .zmx-close h2 { color: #FFFFFF !important; font-size: 44px !important; font-size: clamp(40px, 10vw, 84px) !important; line-height: 0.98 !important; margin-bottom: 14px !important; }
+#zuda-mx .zmx-close p { color: #FFFFFF !important; max-width: 520px !important; margin: 0 0 22px !important; }
+#zuda-mx .zmx-close .zmx-small { color: #DDBC89 !important; font-size: 14.5px !important; margin: 14px 0 0 !important; }
 #zuda-mx .zmx-close .zmx-small a { color: #DDBC89 !important; text-decoration: underline !important; }
-#zuda-mx .zmx-ph { display: flex !important; align-items: center !important; justify-content: center !important; text-align: center !important; background: #F3F3F3 !important; border: 2px dashed #DDBC89 !important; color: #313131 !important; font-family: 'Oswald', Helvetica, Arial, sans-serif !important; text-transform: uppercase !important; letter-spacing: 2px !important; font-size: 13px !important; line-height: 1.5 !important; padding: 18px !important; }
-#zuda-mx .zmx-ph-hero { min-height: 300px !important; background: #313131 !important; color: #DDBC89 !important; border-color: #DDBC89 !important; }
-#zuda-mx .zmx-ph-wide { min-height: 300px !important; width: 100% !important; }
-#zuda-mx .zmx-ph-circle { width: 220px !important; height: 220px !important; border-radius: 50% !important; margin: 0 auto !important; font-size: 12px !important; }
-#zuda-mx .zmx-img-hero { display: block !important; width: 100% !important; height: 320px !important; object-fit: cover !important; }
-#zuda-mx .zmx-img-wide { display: block !important; width: 100% !important; height: 340px !important; object-fit: cover !important; border-radius: 2px !important; }
-#zuda-mx .zmx-img-circle { display: block !important; width: 220px !important; height: 220px !important; border-radius: 50% !important; object-fit: cover !important; margin: 0 auto !important; }
 @media (min-width: 768px) {
-#zuda-mx .zmx-section { padding: 80px 0 !important; }
-#zuda-mx .zmx-hero h1 { font-size: 58px !important; }
+#zuda-mx .zmx-section { padding: 96px 0 !important; }
+#zuda-mx .zmx-h2 { font-size: 52px !important; }
+#zuda-mx .zmx-hero-text { padding-bottom: 64px !important; }
 #zuda-mx .zmx-hero .zmx-sub { font-size: 20px !important; }
-#zuda-mx .zmx-ph-hero, #zuda-mx .zmx-img-hero { min-height: 440px !important; height: 440px !important; }
-#zuda-mx .zmx-facts { grid-template-columns: repeat(4, 1fr) !important; border-top: none !important; }
-#zuda-mx .zmx-fact { border-bottom: none !important; border-left: 1px solid #DDBC89 !important; padding: 8px 14px !important; }
-#zuda-mx .zmx-fact:first-child { border-left: none !important; }
-#zuda-mx .zmx-two { grid-template-columns: 1fr 1fr !important; gap: 48px !important; }
-#zuda-mx .zmx-hosts { grid-template-columns: 1fr 1fr !important; }
-#zuda-mx .zmx-intro h2, #zuda-mx .zmx-h2, #zuda-mx .zmx-two h2 { font-size: 32px !important; }
-#zuda-mx .zmx-close h2 { font-size: 38px !important; }
+#zuda-mx .zmx-facts { grid-template-columns: repeat(4, 1fr) !important; }
+#zuda-mx .zmx-fact { border-bottom: none !important; border-left: 1px solid rgba(221,188,137,0.45) !important; padding: 6px 18px !important; }
+#zuda-mx .zmx-fact:first-child { border-left: none !important; padding-left: 0 !important; }
+#zuda-mx .zmx-intro { grid-template-columns: 1fr 1fr !important; gap: 64px !important; }
+#zuda-mx .zmx-rows { gap: 72px !important; }
+#zuda-mx .zmx-row { display: grid !important; grid-template-columns: 1.35fr 1fr !important; gap: 48px !important; align-items: center !important; }
+#zuda-mx .zmx-row:nth-child(even) { grid-template-columns: 1fr 1.35fr !important; }
+#zuda-mx .zmx-row:nth-child(even) img { order: 2 !important; }
+#zuda-mx .zmx-row h3 { font-size: 28px !important; margin-top: 0 !important; }
+#zuda-mx .zmx-strip { padding-left: max(22px, calc((100vw - 1120px) / 2 + 22px)) !important; }
+#zuda-mx .zmx-strip figure { flex-basis: 34% !important; }
+#zuda-mx .zmx-swipe { display: none !important; }
+#zuda-mx .zmx-two { grid-template-columns: 1fr 1fr !important; gap: 56px !important; }
+#zuda-mx .zmx-band { height: 560px !important; }
+#zuda-mx .zmx-hosts { grid-template-columns: repeat(var(--zmx-hosts, 2), 1fr) !important; gap: 44px !important; }
+#zuda-mx .zmx-know { grid-template-columns: 1fr 1fr !important; column-gap: 56px !important; }
+#zuda-mx .zmx-close { min-height: 640px !important; }
+#zuda-mx .zmx-close-text { padding-bottom: 72px !important; }
 }
-#zuda-mx .zmx-hero-circle { padding-top: 44px !important; }
-#zuda-mx .zmx-hero .zmx-price { color: #FFFFFF !important; font-size: 15px !important; margin: 18px auto 0 !important; }
-#zuda-mx .zmx-study { counter-reset: zmx !important; }
-#zuda-mx .zmx-study li { counter-increment: zmx !important; padding-left: 46px !important; }
-#zuda-mx .zmx-study li::before { content: counter(zmx) !important; width: auto !important; height: auto !important; border-radius: 0 !important; background: transparent !important; top: 14px !important; color: #DDBC89 !important; font-family: 'Oswald', 'Brandon Grotesque', Helvetica, Arial, sans-serif !important; font-size: 26px !important; font-weight: 500 !important; }
-#zuda-mx .zmx-lead { max-width: 680px !important; margin: 0 auto 34px !important; text-align: center !important; }
-#zuda-mx .zmx-after { max-width: 760px !important; margin: 26px auto 0 !important; text-align: center !important; }
-#zuda-mx .zmx-host .zmx-creds { font-family: 'Oswald', 'Brandon Grotesque', Helvetica, Arial, sans-serif !important; text-transform: uppercase !important; letter-spacing: 2px !important; font-size: 13px !important; color: #313131 !important; margin: 0 0 10px !important; }
-#zuda-mx .zmx-host h3 { margin-bottom: 6px !important; }
-@media (min-width: 768px) {
-#zuda-mx .zmx-hosts { grid-template-columns: repeat(3, 1fr) !important; max-width: 1040px !important; gap: 32px !important; }
-}
-#zuda-mx .zmx-img-top { display: block !important; width: 100% !important; max-width: 900px !important; height: 240px !important; object-fit: cover !important; border-radius: 2px !important; margin: 0 auto 34px !important; }
-#zuda-mx .zmx-gallery { display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 10px !important; max-width: 1040px !important; margin: 0 auto !important; }
-#zuda-mx .zmx-gallery img { display: block !important; width: 100% !important; height: 170px !important; object-fit: cover !important; border-radius: 2px !important; }
-#zuda-mx .zmx-band { display: block !important; width: 100% !important; height: 240px !important; object-fit: cover !important; }
-@media (min-width: 768px) {
-#zuda-mx .zmx-img-top { height: 420px !important; }
-#zuda-mx .zmx-gallery { grid-template-columns: repeat(4, 1fr) !important; gap: 14px !important; }
-#zuda-mx .zmx-gallery img { height: 280px !important; }
-#zuda-mx .zmx-band { height: 460px !important; }
+@media (min-width: 900px) {
+#zuda-mx .zmx-hero.zmx-hero-split { display: grid !important; grid-template-columns: 1.1fr 1fr !important; align-items: stretch !important; min-height: 700px !important; }
+#zuda-mx .zmx-hero.zmx-hero-split > img { position: relative !important; order: 2 !important; }
+#zuda-mx .zmx-hero.zmx-hero-split::after { display: none !important; }
+#zuda-mx .zmx-hero.zmx-hero-split .zmx-hero-text { align-self: center !important; padding: 60px 48px 60px max(22px, calc((100vw - 1120px) / 2 + 22px)) !important; }
+#zuda-mx .zmx-hero.zmx-hero-split h1 { font-size: clamp(64px, 8vw, 120px) !important; }
 }
 </style>
-<section class="zmx-hero">
-<div class="zmx-hero-circle">
-<img class="zmx-img-circle" src="hero.jpg" alt="Heidi Hemler and Jimmy Wheeler teaching a class together">
-</div>
+<section class="zmx-hero zmx-hero-split">
+<img src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_1200/zuda-heidi-sunset-seated.jpg" alt="Heidi Hemler seated in meditation on the rocks beside the ocean at sunset">
 <div class="zmx-hero-text">
-<span class="zmx-label zmx-eyebrow">200-Hour Yoga Teacher Training &middot; Mexico</span>
+<span class="zmx-label zmx-eyebrow">200-Hour Yoga Teacher Training in Mexico</span>
 <h1>Become a Yogi</h1>
-<p class="zmx-dates" style="margin-bottom: 14px !important;">Powered by Zuda Yoga</p>
-<p class="zmx-sub">Two weeks of practice, study and teaching on Mexico's Pacific coast, led by Heidi Hemler, Jimmy Wheeler and Jean Conover.</p>
-<p class="zmx-dates">Saturday, October 16 to Saturday, October 30, 2027 &middot; Mar de Jade &middot; Chacala, Nayarit</p>
+<p class="zmx-sub">Two weeks of practice, study and teaching on Mexico's Pacific coast, led by Heidi Hemler, Jimmy Wheeler and Jean Conover. Powered by Zuda Yoga.</p>
+<p class="zmx-dates">Saturday, October 16 to Saturday, October 30, 2027</p>
 <a class="zmx-btn zmx-btn-gold" href="https://www.wetravel.com/trips/become-a-yogi-200-mexico-jean-conover-yoga-8184573799" target="_blank" rel="noopener">Reserve Your Spot</a>
 <a class="zmx-btn zmx-btn-line" href="https://www.wetravel.com/trips/become-a-yogi-200-mexico-jean-conover-yoga-8184573799" target="_blank" rel="noopener">See Full Details</a>
-<p class="zmx-price">$4,500 tuition &middot; $1,000 deposit holds your spot &middot; Booking on WeTravel [TO CONFIRM price and room options]</p>
+<p class="zmx-note">$4,500 tuition. A $1,000 deposit holds your spot. [TO CONFIRM price and room options]</p>
 </div>
 </section>
-<section class="zmx-section">
-<div class="zmx-wrap">
-<div class="zmx-intro">
-<svg class="zmx-wave" viewBox="0 0 160 18" aria-hidden="true"><path d="M0 9 Q 10 0 20 9 T 40 9 T 60 9 T 80 9 T 100 9 T 120 9 T 140 9 T 160 9" fill="none" stroke="#DDBC89" stroke-width="1.5"/></svg>
-<h2>Two weeks to go deeper</h2>
-<p>Become a Yogi 200, powered by Zuda Yoga, is a Yoga Alliance certified 200-hour teacher training [TO CONFIRM Yoga Alliance wording], taught as a two-week immersion at Mar de Jade, a wellness resort and yoga retreat center between the jungle and the beach in Chacala, Nayarit.</p>
-<p>The training is rooted in the 7 Doorways of Vinyasa Yoga, developed by Jonny and Jonah Kest, and draws directly from the Ashtanga lineage. Come to teach, or come to deepen your own practice. New and experienced students are welcome.</p>
-</div>
-</div>
-</section>
-<section class="zmx-charcoal" style="padding: 34px 0 !important;">
+<section class="zmx-charcoal" style="padding: 26px 0 !important;">
 <div class="zmx-wrap">
 <div class="zmx-facts">
 <div class="zmx-fact"><span class="zmx-label">Dates</span><p>Saturday, October 16 to Saturday, October 30, 2027</p></div>
@@ -148,63 +147,81 @@ html,body{margin:0;padding:0;background:#FFFFFF}
 </section>
 <section class="zmx-section">
 <div class="zmx-wrap">
-<h2 class="zmx-h2">What you'll study</h2>
-<img class="zmx-img-top" src="https://mardejade.com/wp-content/uploads/2017/03/YOGA_RETREAT_MEXICO.jpg" alt="Yoga overlooking the beach at Mar de Jade in Chacala, Mexico">
-<ul class="zmx-list zmx-study">
-<li><span class="zmx-label">Asana and alignment</span><p>Daily guided Vinyasa and Yin, alignment, modifications and advanced postures.</p></li>
-<li><span class="zmx-label">Breath and meditation</span><p>Pranayama, breathwork and mindfulness, practiced every day.</p></li>
-<li><span class="zmx-label">Teaching and cueing</span><p>Sequencing in the 7 Doorways method, hands-on adjustments and finding your teaching voice.</p></li>
-<li><span class="zmx-label">Philosophy and ethics</span><p>The Yoga Sutras, the Eight Limbs, the history of yoga and how it lives off the mat.</p></li>
-<li><span class="zmx-label">Anatomy</span><p>Functional movement and injury prevention, so you can teach every body with care.</p></li>
-<li><span class="zmx-label">The business of yoga</span><p>Marketing, branding and finding your place as a new teacher.</p></li>
-</ul>
-<p class="zmx-after">Along the way you'll also have inversion and handstand workshops, special guest workshops and one-on-one support from your trainers.</p>
-<p style="text-align:center !important; margin-top: 30px !important;"><a class="zmx-btn zmx-btn-dark" href="https://www.wetravel.com/trips/become-a-yogi-200-mexico-jean-conover-yoga-8184573799" target="_blank" rel="noopener">See the Full Curriculum</a></p>
+<div class="zmx-intro">
+<div>
+<svg class="zmx-wave" viewBox="0 0 160 18" aria-hidden="true"><path d="M0 9 Q 10 0 20 9 T 40 9 T 60 9 T 80 9 T 100 9 T 120 9 T 140 9 T 160 9" fill="none" stroke="#DDBC89" stroke-width="1.5"/></svg>
+<h2 class="zmx-h2">Two weeks to go deeper</h2>
+<p>Become a Yogi 200, powered by Zuda Yoga, is a Yoga Alliance certified 200-hour teacher training [TO CONFIRM Yoga Alliance wording], taught as a two-week immersion at Mar de Jade, a wellness resort and yoga retreat center between the jungle and the beach in Chacala, Nayarit.</p>
+<p>The training is rooted in the 7 Doorways of Vinyasa Yoga, developed by Jonny and Jonah Kest, and draws directly from the Ashtanga lineage. Come to teach, or come to deepen your own practice. New and experienced students are welcome.</p>
+</div>
+<div class="zmx-duo">
+<img src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_1000/zuda-team-heidi-jimmy-tall.jpg" alt="Heidi Hemler and Jimmy Wheeler teaching a class together" loading="lazy">
+<img src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_800/zuda-mexico-mdj-beach.jpg" alt="The beach at Chacala beside Mar de Jade" loading="lazy">
+</div>
+</div>
 </div>
 </section>
 <section class="zmx-section zmx-silver">
 <div class="zmx-wrap">
+<h2 class="zmx-h2">What you'll study</h2>
+<p class="zmx-lede">Six areas of study, practiced every day for two weeks.</p>
+<div class="zmx-rows">
+<div class="zmx-row"><img src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_1400/zuda-class-in-motion.jpg" alt="A full class moving through a twisting lunge together" loading="lazy"><div><h3>Asana and alignment</h3><p>Daily guided Vinyasa and Yin, alignment, modifications and advanced postures.</p></div></div>
+<div class="zmx-row"><img src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_800/zuda-mexico-mdj-sunset-yoga.jpg" alt="Yoga at sunset at Mar de Jade" loading="lazy"><div><h3>Breath and meditation</h3><p>Pranayama, breathwork and mindfulness, practiced every day.</p></div></div>
+<div class="zmx-row"><img src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_1400/zuda-heidi-teaching-mic.jpg" alt="Heidi Hemler teaching a class with a headset microphone" loading="lazy"><div><h3>Teaching and cueing</h3><p>Sequencing in the 7 Doorways method, hands-on adjustments and finding your teaching voice.</p></div></div>
+<div class="zmx-row"><img src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_1400/zuda-heidi-journaling.jpg" alt="Heidi Hemler writing in a journal in warm evening light" loading="lazy"><div><h3>Philosophy and ethics</h3><p>The Yoga Sutras, the Eight Limbs, the history of yoga and how it lives off the mat.</p></div></div>
+<div class="zmx-row"><img src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_1400/zuda-heidi-adjustment.jpg" alt="Heidi Hemler giving a student a hands-on adjustment" loading="lazy"><div><h3>Anatomy</h3><p>Functional movement and injury prevention, so you can teach every body with care.</p></div></div>
+<div class="zmx-row"><img src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_1400/zuda-community.jpg" alt="Heidi Hemler with two students in front of the Zuda Yoga sign" loading="lazy"><div><h3>The business of yoga</h3><p>Marketing, branding and finding your place as a new teacher.</p></div></div>
+</div>
+<p style="margin-top: 40px !important; max-width: 620px !important;">Along the way you'll also have inversion and handstand workshops, special guest workshops and one-on-one support from your trainers.</p>
+<p style="margin: 30px 0 0 !important;"><a class="zmx-btn zmx-btn-dark" href="https://www.wetravel.com/trips/become-a-yogi-200-mexico-jean-conover-yoga-8184573799" target="_blank" rel="noopener">See the Full Curriculum</a></p>
+</div>
+</section>
+<section class="zmx-section" style="padding-bottom: 30px !important;">
+<div class="zmx-wrap">
 <div class="zmx-two">
-<img class="zmx-img-wide" src="https://mardejade.com/wp-content/uploads/2017/03/MAR_DE_JADE_CHACALA_MEXICO.jpg" alt="Mar de Jade retreat center in Chacala, Mexico">
+<img src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_1000/zuda-mexico-mdj-front.jpg" alt="Mar de Jade retreat center in Chacala, Mexico" loading="lazy">
 <div>
-<span class="zmx-label" style="color:#313131 !important; font-size:13px !important; letter-spacing:4px !important; display:block !important; margin-bottom:10px !important;">Your home for the two weeks</span>
-<h2>Mar de Jade</h2>
+<svg class="zmx-wave" viewBox="0 0 160 18" aria-hidden="true"><path d="M0 9 Q 10 0 20 9 T 40 9 T 60 9 T 80 9 T 100 9 T 120 9 T 140 9 T 160 9" fill="none" stroke="#DDBC89" stroke-width="1.5"/></svg>
+<h2 class="zmx-h2">Your home: Mar de Jade</h2>
 <p>Mar de Jade is a wellness resort and yoga retreat center set between tropical jungle and a sandy beach in Chacala, on Mexico's Pacific coast.</p>
 <p>Tuition includes your accommodations and meals, so your days can center on practice, study and the people training beside you.</p>
 </div>
 </div>
 </div>
 </section>
-<section class="zmx-section" style="padding-top: 0 !important;">
-<div class="zmx-wrap">
-<h2 class="zmx-h2">Life at Mar de Jade</h2>
-<div class="zmx-gallery">
-<img src="https://mardejade.com/wp-content/uploads/2018/02/Chacala_Nayarit_Mexico-e1518505499265-862x438.jpg" alt="Aerial view of the beach at Chacala, Nayarit, Mexico">
-<img src="https://mardejade.com/wp-content/uploads/2017/03/MAR_DE_JADE_POOL_CHACALA.jpg" alt="The pool at Mar de Jade">
-<img src="https://mardejade.com/wp-content/uploads/2017/03/OCEAN_ROOM_KING_MAR_DE_JADE.jpg" alt="An ocean view room at Mar de Jade">
-<img src="https://mardejade.com/wp-content/uploads/2017/03/HOME_MADE_BREKFAST.jpg" alt="Breakfast at Mar de Jade">
-</div>
+<section style="padding: 0 0 60px !important;">
+<div class="zmx-wrap"><p class="zmx-swipe">Swipe to look around</p></div>
+<div class="zmx-strip zmx-strip-wide">
+<figure><img src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_1000/zuda-mexico-mdj-studio.jpg" alt="A yoga studio at Mar de Jade" loading="lazy"><figcaption>The studio</figcaption></figure>
+<figure><img src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_800/zuda-mexico-mdj-yoga-beach.jpg" alt="Yoga overlooking the beach at Mar de Jade" loading="lazy"><figcaption>Practice by the ocean</figcaption></figure>
+<figure><img src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_800/zuda-mexico-mdj-pool.jpg" alt="The pool at Mar de Jade" loading="lazy"><figcaption>The pool</figcaption></figure>
+<figure><img src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_800/zuda-mexico-mdj-ocean-room.jpg" alt="An ocean view room at Mar de Jade" loading="lazy"><figcaption>Your room</figcaption></figure>
+<figure><img src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_800/zuda-mexico-mdj-breakfast.jpg" alt="Breakfast at Mar de Jade" loading="lazy"><figcaption>Meals</figcaption></figure>
+<figure><img src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_800/zuda-mexico-mdj-night.jpg" alt="Mar de Jade lit up at night" loading="lazy"><figcaption>Evenings</figcaption></figure>
 </div>
 </section>
+<img class="zmx-band" src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_1800/zuda-heidi-teaching-studio.jpg" alt="Heidi Hemler teaching in a wood-floored studio" loading="lazy">
 <section class="zmx-section">
 <div class="zmx-wrap">
-<h2 class="zmx-h2" style="margin-bottom: 14px !important;">Held with care</h2>
-<p class="zmx-lead">Three lead trainers who share one lineage and bring 7,000 hours of training and teaching in it.</p>
+<svg class="zmx-wave" viewBox="0 0 160 18" aria-hidden="true"><path d="M0 9 Q 10 0 20 9 T 40 9 T 60 9 T 80 9 T 100 9 T 120 9 T 140 9 T 160 9" fill="none" stroke="#DDBC89" stroke-width="1.5"/></svg>
+<h2 class="zmx-h2">Held with care</h2>
+<p class="zmx-lede">Three lead trainers who share one lineage and bring 7,000 hours of training and teaching in it.</p>
 <div class="zmx-hosts">
 <div class="zmx-host">
-<img class="zmx-img-circle" src="https://images.squarespace-cdn.com/content/v1/687d4f0df3c19d4b337e7952/7169b538-61a2-41b7-86b9-24260db1957a/z_39.jpg" alt="Heidi Hemler">
+<img src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_900/zuda-heidi-sunset-hands.jpg" alt="Heidi Hemler" loading="lazy">
 <h3>Heidi Hemler</h3>
 <p class="zmx-creds">MS, E-RYT 500, YACEP</p>
 <p>Owner of Zuda Yoga in Rocklin and co-founder of Sacred Reset. Heidi teaches 7 Doorways, Ashtanga, Yin and Sound Healing.</p>
 </div>
 <div class="zmx-host">
-<img class="zmx-img-circle" src="https://images.squarespace-cdn.com/content/687d4f0df3c19d4b337e7952/1ec285d8-91d7-4766-8334-a6ed8ba5da08/Image+2-17-20+at+2.52+PM.jpg?content-type=image%2Fjpeg" alt="Jimmy Wheeler">
+<img src="https://images.squarespace-cdn.com/content/687d4f0df3c19d4b337e7952/1ec285d8-91d7-4766-8334-a6ed8ba5da08/Image+2-17-20+at+2.52+PM.jpg?content-type=image%2Fjpeg" alt="Jimmy Wheeler" loading="lazy">
 <h3>Jimmy Wheeler</h3>
 <p class="zmx-creds">RYT 500</p>
-<p>Founder of Sacred Reset, based in Bozeman, Montana. Jimmy teaches Ashtanga and 7 Doorways.</p>
+<p>Founder of Sacred Reset, based in Bozeman, Montana. Jimmy trained with Jonah Kest in the Seven Doorways lineage and is known for inventive sequencing, arm balances and inversions.</p>
 </div>
 <div class="zmx-host">
-<div class="zmx-ph zmx-ph-circle">Image placeholder 5<br>Jean headshot<br>(circle crop)</div>
+<div class="zmx-ph">Photo needed<br>Jean Conover</div>
 <h3>Jean Conover</h3>
 <p class="zmx-creds">E-RYT 500</p>
 <p>A teacher trainer who studied under Jonah Kest. Jean teaches at Namaha Yoga in Bozeman and specializes in handstands, arm balances and inversions.</p>
@@ -212,22 +229,21 @@ html,body{margin:0;padding:0;background:#FFFFFF}
 </div>
 </div>
 </section>
-<section class="zmx-section zmx-silver">
+<section class="zmx-section">
 <div class="zmx-wrap">
+<h2 class="zmx-h2" style="margin-bottom: 28px !important;">The details</h2>
 <div class="zmx-know">
-<h2 class="zmx-h2">The details</h2>
-<p><strong>Included.</strong> 200-hour training and course content, accommodations at Mar de Jade, meals, mentorship and one-on-one support.</p>
-<p><strong>Not included.</strong> Airfare and airport transfers.</p>
-<p><strong>Getting there.</strong> Fly into Tepic or Puerto Vallarta. Arrive Saturday, October 16, 2027 and depart Saturday, October 30, 2027.</p>
-<p><strong>Booking.</strong> Booking happens on WeTravel. A $1,000 deposit holds your spot.</p>
-<p><strong>Cancellations.</strong> [TO CONFIRM: Heidi wants the same policy as the retreats. It is not on the WeTravel listing yet, so the wording and dates are needed before it shows here.]</p>
+<div><h3>Included</h3><p>200-hour training and course content, accommodations at Mar de Jade, meals, mentorship and one-on-one support.</p></div>
+<div><h3>Not included</h3><p>Airfare and airport transfers.</p></div>
+<div><h3>Getting there</h3><p>Fly into Tepic or Puerto Vallarta. Arrive Saturday, October 16, 2027 and depart Saturday, October 30, 2027.</p></div>
+<div><h3>Booking</h3><p>Booking happens on WeTravel. A $1,000 deposit holds your spot.</p></div>
+<div><h3>Cancellations</h3><p>[TO CONFIRM: Heidi wants the same policy as the retreats. It is not on the WeTravel listing yet, so the wording and dates are needed before this shows.]</p></div>
 </div>
 </div>
 </section>
-<img class="zmx-band" src="https://mardejade.com/wp-content/uploads/2017/03/SUNSET_YOGA_MEXICO_RETREAT.jpg" alt="Sunset at Mar de Jade in Chacala, Mexico">
-<section class="zmx-charcoal">
-<div class="zmx-close">
-<svg class="zmx-wave" viewBox="0 0 160 18" aria-hidden="true"><path d="M0 9 Q 10 0 20 9 T 40 9 T 60 9 T 80 9 T 100 9 T 120 9 T 140 9 T 160 9" fill="none" stroke="#DDBC89" stroke-width="1.5"/></svg>
+<section class="zmx-close">
+<img src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_1600/zuda-heidi-journaling.jpg" alt="Heidi Hemler writing in a journal in warm evening light" loading="lazy">
+<div class="zmx-close-text">
 <h2>Your training starts here</h2>
 <p>The full curriculum, trip details and booking all live on WeTravel. A $1,000 deposit holds your spot.</p>
 <a class="zmx-btn zmx-btn-gold" href="https://www.wetravel.com/trips/become-a-yogi-200-mexico-jean-conover-yoga-8184573799" target="_blank" rel="noopener">Reserve Your Spot</a>
