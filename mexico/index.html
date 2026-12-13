@@ -65,12 +65,17 @@ html,body{margin:0;padding:0;background:#FFFFFF}
 #zuda-mx .zmx-strip img { width: 100% !important; aspect-ratio: 4 / 5 !important; object-fit: cover !important; border-radius: 2px !important; }
 #zuda-mx .zmx-strip.zmx-strip-wide img { aspect-ratio: 3 / 2 !important; }
 #zuda-mx .zmx-strip figcaption { font-family: 'Oswald', 'Brandon Grotesque', Helvetica, Arial, sans-serif !important; text-transform: uppercase !important; letter-spacing: 2.5px !important; font-size: 13px !important; color: #313131 !important; padding-top: 10px !important; }
-#zuda-mx .zmx-swipe { font-family: 'Oswald', 'Brandon Grotesque', Helvetica, Arial, sans-serif !important; text-transform: uppercase !important; letter-spacing: 3px !important; font-size: 12px !important; color: #313131 !important; margin: 0 0 14px !important; }
+#zuda-mx .zmx-swipe { font-family: 'Oswald', 'Brandon Grotesque', Helvetica, Arial, sans-serif !important; text-transform: uppercase !important; letter-spacing: 3px !important; font-size: 12px !important; color: #313131 !important; margin: 0 !important; }
+#zuda-mx .zmx-nav { display: flex !important; align-items: center !important; justify-content: space-between !important; gap: 12px !important; margin-bottom: 14px !important; }
+#zuda-mx .zmx-nav > div { display: flex !important; gap: 10px !important; }
+#zuda-mx .zmx-nav button { width: 46px !important; height: 46px !important; border-radius: 50% !important; border: 1.5px solid #313131 !important; background: #FFFFFF !important; display: flex !important; align-items: center !important; justify-content: center !important; cursor: pointer !important; padding: 0 !important; }
+#zuda-mx .zmx-nav button:hover { background: #DDBC89 !important; border-color: #DDBC89 !important; }
+#zuda-mx .zmx-nav button:focus-visible { outline: 3px solid #DDBC89 !important; outline-offset: 3px !important; }
 #zuda-mx .zmx-two { display: grid !important; grid-template-columns: 1fr !important; gap: 26px !important; align-items: center !important; }
 #zuda-mx .zmx-two > img { width: 100% !important; aspect-ratio: 4 / 3 !important; object-fit: cover !important; border-radius: 2px !important; }
 #zuda-mx .zmx-press { border-left: 3px solid #DDBC89 !important; padding: 4px 0 4px 18px !important; margin-top: 22px !important; }
 #zuda-mx .zmx-press p { font-size: 15.5px !important; font-style: italic !important; margin: 0 !important; }
-#zuda-mx .zmx-band { width: 100% !important; height: 300px !important; object-fit: cover !important; object-position: center 30% !important; }
+#zuda-mx .zmx-band { width: 100% !important; height: 300px !important; object-fit: cover !important; object-position: center 12% !important; }
 #zuda-mx .zmx-hosts { display: grid !important; grid-template-columns: 1fr !important; gap: 40px !important; }
 #zuda-mx .zmx-host img, #zuda-mx .zmx-host .zmx-ph { width: 100% !important; max-width: 420px !important; aspect-ratio: 4 / 5 !important; object-fit: cover !important; object-position: center 20% !important; border-radius: 2px !important; }
 #zuda-mx .zmx-host h3 { font-size: 24px !important; margin: 18px 0 4px !important; }
@@ -107,7 +112,6 @@ html,body{margin:0;padding:0;background:#FFFFFF}
 #zuda-mx .zmx-row h3 { font-size: 28px !important; margin-top: 0 !important; }
 #zuda-mx .zmx-strip { padding-left: max(22px, calc((100vw - 1120px) / 2 + 22px)) !important; }
 #zuda-mx .zmx-strip figure { flex-basis: 34% !important; }
-#zuda-mx .zmx-swipe { display: none !important; }
 #zuda-mx .zmx-two { grid-template-columns: 1fr 1fr !important; gap: 56px !important; }
 #zuda-mx .zmx-band { height: 560px !important; }
 #zuda-mx .zmx-hosts { grid-template-columns: repeat(var(--zmx-hosts, 2), 1fr) !important; gap: 44px !important; }
@@ -169,9 +173,9 @@ html,body{margin:0;padding:0;background:#FFFFFF}
 <div class="zmx-row"><img src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_1400/zuda-class-in-motion.jpg" alt="A full class moving through a twisting lunge together" loading="lazy"><div><h3>Asana and alignment</h3><p>Daily guided Vinyasa and Yin, alignment, modifications and advanced postures.</p></div></div>
 <div class="zmx-row"><img src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_800/zuda-mexico-mdj-sunset-yoga.jpg" alt="Yoga at sunset at Mar de Jade" loading="lazy"><div><h3>Breath and meditation</h3><p>Pranayama, breathwork and mindfulness, practiced every day.</p></div></div>
 <div class="zmx-row"><img src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_1400/zuda-heidi-teaching-mic.jpg" alt="Heidi Hemler teaching a class with a headset microphone" loading="lazy"><div><h3>Teaching and cueing</h3><p>Sequencing in the 7 Doorways method, hands-on adjustments and finding your teaching voice.</p></div></div>
-<div class="zmx-row"><img src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_1400/zuda-heidi-journaling.jpg" alt="Heidi Hemler writing in a journal in warm evening light" loading="lazy"><div><h3>Philosophy and ethics</h3><p>The Yoga Sutras, the Eight Limbs, the history of yoga and how it lives off the mat.</p></div></div>
+<div class="zmx-row"><img style="object-position: center 14% !important;" src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_1400/zuda-heidi-journaling.jpg" alt="Heidi Hemler writing in a journal in warm evening light" loading="lazy"><div><h3>Philosophy and ethics</h3><p>The Yoga Sutras, the Eight Limbs, the history of yoga and how it lives off the mat.</p></div></div>
 <div class="zmx-row"><img src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_1400/zuda-heidi-adjustment.jpg" alt="Heidi Hemler giving a student a hands-on adjustment" loading="lazy"><div><h3>Anatomy</h3><p>Functional movement and injury prevention, so you can teach every body with care.</p></div></div>
-<div class="zmx-row"><img src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_1400/zuda-community.jpg" alt="Heidi Hemler with two students in front of the Zuda Yoga sign" loading="lazy"><div><h3>The business of yoga</h3><p>Marketing, branding and finding your place as a new teacher.</p></div></div>
+<div class="zmx-row"><img src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_1400/zuda-heidi-teaching-studio.jpg" alt="Heidi Hemler teaching in a wood-floored studio" loading="lazy"><div><h3>The business of yoga</h3><p>Marketing, branding and finding your place as a new teacher.</p></div></div>
 </div>
 <p style="margin-top: 40px !important; max-width: 620px !important;">Along the way you'll also have inversion and handstand workshops, special guest workshops and one-on-one support from your trainers.</p>
 <p style="margin: 30px 0 0 !important;"><a class="zmx-btn zmx-btn-dark" href="https://www.wetravel.com/trips/become-a-yogi-200-mexico-jean-conover-yoga-8184573799" target="_blank" rel="noopener">See the Full Curriculum</a></p>
@@ -191,7 +195,7 @@ html,body{margin:0;padding:0;background:#FFFFFF}
 </div>
 </section>
 <section style="padding: 0 0 60px !important;">
-<div class="zmx-wrap"><p class="zmx-swipe">Swipe to look around</p></div>
+<div class="zmx-wrap"><div class="zmx-nav"><p class="zmx-swipe">Swipe or use the arrows</p><div><button type="button" data-dir="-1" aria-label="Previous photos"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="#313131" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button type="button" data-dir="1" aria-label="More photos"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="#313131" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div></div>
 <div class="zmx-strip zmx-strip-wide">
 <figure><img src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_1000/zuda-mexico-mdj-studio.jpg" alt="A yoga studio at Mar de Jade" loading="lazy"><figcaption>The studio</figcaption></figure>
 <figure><img src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_800/zuda-mexico-mdj-yoga-beach.jpg" alt="Yoga overlooking the beach at Mar de Jade" loading="lazy"><figcaption>Practice by the ocean</figcaption></figure>
@@ -201,7 +205,7 @@ html,body{margin:0;padding:0;background:#FFFFFF}
 <figure><img src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_800/zuda-mexico-mdj-night.jpg" alt="Mar de Jade lit up at night" loading="lazy"><figcaption>Evenings</figcaption></figure>
 </div>
 </section>
-<img class="zmx-band" src="https://res.cloudinary.com/dstssdnoj/image/upload/f_auto,q_auto,c_limit,w_1800/zuda-heidi-teaching-studio.jpg" alt="Heidi Hemler teaching in a wood-floored studio" loading="lazy">
+<script>(function(){var r=document.getElementById('zuda-mx');if(!r)return;var s=r.querySelector('.zmx-strip');r.querySelectorAll('.zmx-nav button').forEach(function(b){b.addEventListener('click',function(){if(s)s.scrollBy({left:(b.getAttribute('data-dir')==='-1'?-1:1)*s.clientWidth*0.8,behavior:'smooth'});});});})();</script>
 <section class="zmx-section">
 <div class="zmx-wrap">
 <svg class="zmx-wave" viewBox="0 0 160 18" aria-hidden="true"><path d="M0 9 Q 10 0 20 9 T 40 9 T 60 9 T 80 9 T 100 9 T 120 9 T 140 9 T 160 9" fill="none" stroke="#DDBC89" stroke-width="1.5"/></svg>
